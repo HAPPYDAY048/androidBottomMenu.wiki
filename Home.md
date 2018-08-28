@@ -217,4 +217,4 @@ public class TabEntity implements CustomTabEntity {
 }
 
 
-特别感谢FlycoTabLayout开源框架
+特别感谢FlycoTabLayout开源框架：https://github.com/H07000223/FlycoTabLayout
